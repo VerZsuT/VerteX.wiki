@@ -3,29 +3,24 @@
 
 * ### Раздел BaseLibrary
     * IO
-***
 
 * ### Раздел Compilator
     * Compiator
-***
 
 * ### Раздел Lexer
     * Lexer
     * LexMode
     * Token
     * TokenType
-***
 
 * ### Раздел Parser
     * Parser
     * ParseMode
-***
 
 * ### Раздел VirtualMachine (устаревший).
     * VVMachine
     * Variable
     * VariableType
-***
 
 * ### Program
     * Режимы работы
