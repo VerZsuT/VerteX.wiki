@@ -17,11 +17,6 @@
     * Parser
     * ParseMode
 
-* ### Раздел VirtualMachine (устаревший).
-    * VVMachine
-    * Variable
-    * VariableType
-
 * ### Program
     * Режимы работы
     * Флаги
