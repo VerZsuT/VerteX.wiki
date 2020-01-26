@@ -20,10 +20,10 @@
     * TokenType
 
 * ### [Раздел Parsing](https://github.com/VerZsuT/VerteX/wiki/Раздел-Parsing)
-    * [Check](https://github.com/VerZsuT/VerteX/wiki/Check)
-    * [ParseExceptions](https://github.com/VerZsuT/VerteX/wiki/ParseExceptions)
-    * [ParseMode](https://github.com/VerZsuT/VerteX/wiki/ParseMode)
-    * [Parser](https://github.com/VerZsuT/VerteX/wiki/Parser)
+    * [Check](https://github.com/VerZsuT/VerteX/wiki/Parsing.Check)
+    * [ParseExceptions](https://github.com/VerZsuT/VerteX/wiki/Parsing.ParseExceptions)
+    * [ParseMode](https://github.com/VerZsuT/VerteX/wiki/Parsing.ParseMode)
+    * [Parser](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser)
 
 * ### Program
     * Режимы работы
