@@ -1,4 +1,4 @@
-### [Главная](https://github.com/VerZsuT/VerteX/wiki/Главная)
+### [Главная](https://github.com/VerZsuT/VerteX/wiki)
 ### [Структура языка](https://github.com/VerZsuT/VerteX/wiki/Структура-языка)
 
 * ### Раздел BaseLibrary
