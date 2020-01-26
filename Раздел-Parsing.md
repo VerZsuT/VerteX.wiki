@@ -1,4 +1,4 @@
-# Раздел Parser
+# Раздел Parsing
 
 ```cs
 namespace VerteX.Parsing
