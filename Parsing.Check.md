@@ -2,6 +2,8 @@ _Класс для проверки токенов на соответствие
 
 ```cs
 namespace VerteX.Parsing
+{
+    public static class Check
 ```
 
 Методы:
