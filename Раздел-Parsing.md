@@ -1,5 +1,3 @@
-# Раздел Parsing
-
 ```cs
 namespace VerteX.Parsing
 ```
