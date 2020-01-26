@@ -1,4 +1,4 @@
-_Хранит исключения парсинга._
+_Хранит классы исключений парсинга._
 
 ```cs
 namespace VerteX.Parsing.ParseExceptions
