@@ -1,0 +1,11 @@
+_Проверяет соответствует ли список токенов шаблону **имени переменной**_.
+
+```cs
+namespace VerteX.Parsing
+{
+    public static class Check 
+    {
+        public static bool IsVariableName(List<Token> attributesTokens)
+```
+
+Возвращает _True_ если соответствует и _False_ если нет.
