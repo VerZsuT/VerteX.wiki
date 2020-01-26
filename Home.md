@@ -1,1 +1,5 @@
-Welcome to the VerteX wiki!
+# Добро пожаловать на вики!
+
+## Разделы
+* Синтаксис языка
+* [Структура языка](https://github.com/VerZsuT/VerteX/wiki/Структура-языка)
