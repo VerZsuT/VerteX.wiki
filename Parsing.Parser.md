@@ -6,7 +6,9 @@ namespace VerteX.Parsing
     public static class Parser
 ```
 
-Parser получает на вход список токенов, анализирует его и вызывает методы у CodeGenerator для генерации C# кода.
+Parser получает на вход список токенов, анализирует его и вызывает методы у 
+[CodeGenerator](https://github.com/VerZsuT/VerteX/wiki/Compiling.CodeGenerator) 
+для генерации C# кода.
 
 Поля и свойства:
 * [parseMode](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser.parseMode)
@@ -21,7 +23,9 @@ Parser получает на вход список токенов, анализ�
 * [GetFunctionParameters](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser.GetFunctionParameters)
 * [GetFunctionAttributes](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser.GetFunctionAttributes)
 
-_Используется классом [Program](https://github.com/VerZsuT/VerteX/wiki/Program) для парсинга._
+_Используется классом 
+[Program](https://github.com/VerZsuT/VerteX/wiki/Program) 
+для парсинга._
 
 ***
 **Ссылки:**
