@@ -25,4 +25,4 @@ _Используется классом Program для парсинга._
 
 ***
 **Ссылки:**
-* [Раздел-Parsing](https://github.com/VerZsuT/VerteX/wiki/Раздел-Parsing)
+* [Раздел Parsing](https://github.com/VerZsuT/VerteX/wiki/Раздел-Parsing)
