@@ -16,5 +16,6 @@ namespace VerteX.Parsing
 * [IsVariableName](https://github.com/VerZsuT/VerteX/wiki/Parsing.Check.IsVariableName)
 * [IsVariableSet](https://github.com/VerZsuT/VerteX/wiki/Parsing.Check.IsVariableSet)
 
-Доп. ссылки:
+***
+**Ссылки:**
 * [Раздел Parsing](https://github.com/VerZsuT/VerteX/wiki/Раздел-Parsing)
