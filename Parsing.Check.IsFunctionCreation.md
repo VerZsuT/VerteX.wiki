@@ -11,5 +11,6 @@ namespace VerteX.Parsing
 Возвращает _True_ если соответствует и _False_ если нет.
 
 ***
+**Ссылки:**
 * [Check](https://github.com/VerZsuT/VerteX/wiki/Parsing.Check)
 * [Token](https://github.com/VerZsuT/VerteX/wiki/Lexing.Token)
