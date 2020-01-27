@@ -8,3 +8,7 @@ namespace VerteX.Parsing
         public static bool IsBaseValue(List<Token> attributesTokens)
 ```
 Возвращает _True_ если соответствует и _False_ если нет.
+
+Доп. ссылки:
+* [Check](https://github.com/VerZsuT/VerteX/wiki/Parsing.Check)
+* [Token](https://github.com/VerZsuT/VerteX/wiki/Lexing.Token)
