@@ -9,3 +9,7 @@ namespace VerteX.Parsing
 ```
 
 _Используется классом Parser для определения и установки текущего режима парсинга._
+
+Доп. ссылки:
+* [Parser](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser)
+* [ParseMode](https://github.com/VerZsuT/VerteX/wiki/Parsing.ParseMode)
