@@ -11,3 +11,7 @@ namespace VerteX.Parsing
 * _**FunctionCreation**_ - режим создания функции (тоже определение действия, но вызов метода у CodeGenerator.**NewFunction**).
 
 _Используется только парсером._
+
+***
+**Ссылки:**
+* [Раздел Parsing](https://github.com/VerZsuT/VerteX/wiki/Раздел-Parsing)
