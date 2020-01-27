@@ -21,7 +21,7 @@ Parser получает на вход список токенов, анализ�
 * [GetFunctionParameters](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser.GetFunctionParameters)
 * [GetFunctionAttributes](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser.GetFunctionAttributes)
 
-_Используется классом Program для парсинга._
+_Используется классом [Program](https://github.com/VerZsuT/VerteX/wiki/Program) для парсинга._
 
 ***
 **Ссылки:**
