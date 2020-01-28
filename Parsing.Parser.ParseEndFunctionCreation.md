@@ -3,7 +3,7 @@ namespace VerteX.Parsing
 {
     public static class Parser
     {
-        public static void ParseEndFunctionCreation(List<Token> lineTokens)
+        private static void ParseEndFunctionCreation(List<Token> lineTokens)
 ```
 
 Метод парсит токены окончания объявления функции. А именно вызывает методы у
