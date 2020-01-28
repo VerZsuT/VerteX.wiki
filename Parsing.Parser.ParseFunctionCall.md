@@ -6,8 +6,8 @@ namespace VerteX.Parsing
         public static void ParseFunctionCall(List<Token> lineTokens)
 ```
 
-Метод парсит токены вызова функции. А именно добавляет код вызова функции в
-[CodeGenerator](https://github.com/VerZsuT/VerteX/wiki/Compiling.CodeGenerator).[Main](https://github.com/VerZsuT/VerteX/wiki/Compiling.CodeGenerator.Main).
+Метод парсит токены вызова функции. А именно вызывает методы у
+[CodeGenerator](https://github.com/VerZsuT/VerteX/wiki/Compiling.CodeGenerator).
 
 ***
 **Ссылки:**
