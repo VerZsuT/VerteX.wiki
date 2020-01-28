@@ -3,7 +3,7 @@ namespace VerteX.Parsing
 {
     public static class Parser
     {
-        public static void ParseVariableSet(List<Token> lineTokens)
+        private static void ParseVariableSet(List<Token> lineTokens)
 ```
 
 Метод парсит токены присвоения переменной. А именно вызывает методы у
