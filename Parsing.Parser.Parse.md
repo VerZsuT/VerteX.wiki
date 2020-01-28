@@ -16,4 +16,5 @@ namespace VerteX.Parsing
 
 ***
 **Ссылки:**
+* [Token](https://github.com/VerZsuT/VerteX/wiki/Lexing.Token)
 * [Parser](https://github.com/VerZsuT/VerteX/wiki/Parsing.Parser)
